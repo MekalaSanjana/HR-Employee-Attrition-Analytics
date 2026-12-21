@@ -284,13 +284,9 @@ The analysis identified several employee segments with differences in attrition.
 
 Key findings include:
 
-* Employee attrition varies across departments.
-* Attrition differs significantly across job roles.
-* Employees working overtime show different attrition patterns compared with employees who do not work overtime.
-* Job satisfaction is associated with differences in employee attrition.
-* Attrition varies across different age groups.
-* Employee tenure can be an important factor when analyzing employee turnover.
-* Some employee segments may require additional retention attention.
+- Overall attrition: 237 of 1,470 employees left (16.12%).
+- Employees working overtime left at 30.53% (127 of 416), versus 10.44% (110 of 1,054) for those who did not, about 2.9x higher.
+- The highest-risk segment was Sales Representatives working overtime with 0 to 2 years at the company: 8 of 10 left (80%). The group is small, so treat it as a pointer for further analysis.
 
 > Note: The exact numerical findings should be updated here using the final results from the SQL, Python, and Power BI analysis.
 
