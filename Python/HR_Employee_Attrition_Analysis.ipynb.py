@@ -4,14 +4,13 @@
 # In[1]:
 
 
-import os
-os.listdir()
+
 
 
 # In[2]:
 
 
-os.listdir('Downloads')
+
 
 
 # In[5]:
